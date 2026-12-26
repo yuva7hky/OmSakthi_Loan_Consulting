@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://omsakthiloanconsulting.vercel.app/sitemap.xml
